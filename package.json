@@ -4,7 +4,7 @@
   "private": true,
   "description": "NUVORA — Uangmu, Kendalimu. Personal finance MVP.",
   "engines": {
-    "node": "20.x"
+    "node": "22.x"
   },
   "scripts": {
     "dev": "next dev",
@@ -30,7 +30,7 @@
     "zod": "^3.25.76"
   },
   "optionalDependencies": {
-    "better-sqlite3": "^11.10.0"
+    "better-sqlite3": "^12.4.1"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
