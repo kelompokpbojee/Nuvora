@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #f8fafc;
+  color: #172b3a;
+  font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui,
+    -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible focus for keyboard users, invisible for mouse users. */
+:focus-visible {
+  outline: 2px solid #20b486;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: #b8e5d2;
+  color: #142b45;
+}
+
+@layer components {
+  .nv-card {
+    @apply rounded-2xl border border-slate-100 bg-white shadow-card;
+  }
+
+  .nv-input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm
+      text-ink placeholder:text-slate-400 transition
+      focus:border-emerald focus:outline-none focus:ring-2 focus:ring-emerald/20;
+    min-height: 44px;
+  }
+
+  .nv-label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-secondary;
+  }
+
+  .nv-btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl
+      px-5 text-sm font-semibold transition active:scale-[0.98]
+      disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .nv-btn-primary {
+    @apply nv-btn bg-emerald text-white hover:bg-emerald-dark;
+  }
+
+  .nv-btn-secondary {
+    @apply nv-btn border border-slate-200 bg-white text-ink hover:bg-slate-50;
+  }
+
+  .nv-btn-navy {
+    @apply nv-btn bg-navy text-white hover:bg-navy-light;
+  }
+
+  .nv-chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
