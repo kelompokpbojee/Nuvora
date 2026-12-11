@@ -1,0 +1,10 @@
+node_modules/
+.next/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+backups/*.db
+.env
+.env.local
+*.tsbuildinfo
+npm-debug.log*
