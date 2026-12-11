@@ -1,0 +1,18 @@
+{
+  "name": "NUVORA — Uangmu, Kendalimu",
+  "short_name": "NUVORA",
+  "description": "Aplikasi keuangan pribadi yang membuat pengelolaan uang menjadi mudah.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#142B45",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
